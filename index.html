@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="ปังเว่อร์ by ครูนิด">
+<meta property="og:image" content="cover.webp">
+<title>PVOS | ปังเว่อร์</title>
+<style>
+body { margin: 0; background: #fff4d6; font-family: system-ui; }
+iframe { border: 0; width: 100%; height: 100dvh; display: block; }
+#status { padding: 20px; text-align: center; }
+</style>
+</head>
+<body>
+<p id="status">กำลังเปิดร้าน...</p>
+<script>
+const WEB_APP_URL = '';
+if (/^https:\/\/script.google.com\/macros\/s\/.+\/exec$/.test(WEB_APP_URL)) {
+  const frame = document.createElement('iframe');
+  frame.src = WEB_APP_URL;
+  frame.title = 'PVOS';
+  document.getElementById('status').replaceWith(frame);
+} else {
+  document.getElementById('status').textContent = 'กรุณาตั้งค่า WEB_APP_URL ในไฟล์ index.html';
+}
+</script>
+</body>
+</html>
